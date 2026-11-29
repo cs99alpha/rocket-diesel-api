@@ -1,0 +1,5 @@
+# The database URL is NOT stored here. Set it through the environment
+# (see .env.example): ROCKET_DATABASES={my_db={url="postgres://..."}}
+[default.databases.my_db]
+pool_size = 10
+timeout = 5
